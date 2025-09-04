@@ -9,9 +9,7 @@
 </p>
 
 ###  About Me
-Full-stack developer.  
-React · Node.js · Django · Android (Java/Kotlin)  
-Firebase · PostgreSQL · Python · R (data work)
+I’m a developer with 4 years of experience in buliding and maintaining production apps.
 
 ## 🛠 Tech Stack
 
