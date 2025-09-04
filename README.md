@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=26&duration=3000&lines=Full-stack+Dev;+React+|+Node.js+|+Django+|+Android;Python+%26+R+for+Data" alt="typing animation">
+  <img src="https://readme-typing-svg.herokuapp.com?size=26&duration=3000&lines=Full-stack+Developer" alt="typing animation">
 </p>
 
 <p align="center">
