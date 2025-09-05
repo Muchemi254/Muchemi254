@@ -9,7 +9,7 @@
 </p>
 
 ###  About Me
-I’m a developer with 4 years of experience in buliding and maintaining production apps.
+I’m a developer with 3 years of experience in buliding and maintaining production apps.
 
 ## 🛠 Tech Stack
 
@@ -49,17 +49,15 @@ I’m a developer with 4 years of experience in buliding and maintaining product
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white) — CI/CD pipelines  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) — containerization  
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white) — orchestration  
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white) — infra-as-code  
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white) + ![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white) — monitoring & metrics  
 
-
-###  Featured Projects
+### Featured Projects
 
 | Project | Tech Stack | Description |
 |---------|-------------|-------------|
-| **[lachique-beauty]** | Java, Firebase | Appointment system with admin panel (Java) |
-| **[Mobile-Facenet-Banking-system]** | Java | Android banking app with FaceNet-based authentication |
-| **[ecommerce-app]** | Java | E-commerce application |
+| **[LinkedIn Autoposter](https://github.com/Muchemi254/linkedin-autoposter)** | Python (FastAPI), Firebase | Backend service with RESTful API for AI-generated and scheduled LinkedIn posts |
+| **[Frontend LinkedIn Autoposter](https://github.com/Muchemi254/frontend-linkedin-autoposter)** | Next.js, TypeScript | Web client for creating and scheduling posts via the LinkedIn Autoposter backend |
+| **[AI Receipt Scanner Assistant](https://github.com/Muchemi254/scan_app)** | TypeScript, Gemini AI | AI assistant that scans receipts and extracts structured data for expense tracking |
+| **[Apuesta React](https://github.com/Muchemi254/Apuesta-React)** | React, Node.js, Firebase | Demo football betting site consuming external APIs with scalable frontend/backend |
 | **[minimal-llm-chat]** | HTML, Python (Flask) | Lightweight static chat UI for Ollama with minimal resource use |
 
 ###  GitHub Stats
