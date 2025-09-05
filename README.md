@@ -67,7 +67,7 @@ I’m a developer with 3 years of experience in buliding and maintaining product
 
 ###  Contact
 <p align="center">
-  <a href="https://www.linkedin.com/in/your-linkedin" target="_blank">
+  <a href="https://www.linkedin.com/in/muchemi254" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=fff" alt="LinkedIn">
   </a>
 </p>
