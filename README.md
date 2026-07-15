@@ -9,7 +9,7 @@
 </p>
 
 ###  About Me
-I’m a developer with 3 years of experience in buliding and maintaining production apps.
+I’m a developer with 4 years of experience in buliding and maintaining production apps.
 
 ## 🛠 Tech Stack
 
